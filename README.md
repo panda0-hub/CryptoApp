@@ -7,5 +7,5 @@ This App is made to encrypt any message in any language by the RSA algorithm
 # how to run the file
 ```bash
 javac CryptoApp.java
-java CryptoApp
+java -jar CryptoApp.jar
 ```
